@@ -1,0 +1,56 @@
+.header {
+  background-color: #2563eb;
+  color: white;
+  padding: 20px 40px;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.cart-summary {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart-info p {
+  margin: 5px 0 0;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: white;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-summary {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}

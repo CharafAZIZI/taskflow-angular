@@ -1,22 +1,19 @@
 import { Component } from '@angular/core';
-import { Home } from './home/home';
-import { About } from './about/about';
-import { TaskList } from './task-list/task-list';
-import { CoursesComponent } from './courses/courses'
+import { AppHeader } from './layout/header/header';
+import { CatalogueBody } from './layout/body/body';
+import { AppFooter } from './layout/footer/footer';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [Home, About, TaskList, CoursesComponent],
+  imports: [
+    AppHeader,
+    CatalogueBody,
+    AppFooter
+  ],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class App {
 
-  title = 'TaskFlow';
-  canDelete = false;
-
-  rename() {
-    this.title = 'Mes tâches';
-  }
 }

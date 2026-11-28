@@ -1,0 +1,16 @@
+<div class="catalogue">
+
+  <h2>Notre Catalogue</h2>
+
+  <div class="products-grid">
+
+    @for (product of products; track product.id) {
+      <app-product-card
+        [product]="product"
+        (add)="addToCart($event)"
+      />
+    }
+
+  </div>
+
+</div>

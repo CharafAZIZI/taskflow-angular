@@ -1,48 +1,9 @@
+<div class="app-container">
 
-<header class="header">
+  <app-header />
 
-  <h1>{{ title }}</h1>
+  <app-body />
 
-  <div class="header-actions">
+  <app-footer />
 
-    <button (click)="rename()">
-      Renommer
-    </button>
-
-    <button [disabled]="!canDelete">
-      Supprimer
-    </button>
-
-  </div>
-
-</header>
-
-<aside class="navigation">
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#tasks">Tasks</a>
-</aside>
-
-<main>
-
-  <section id="home">
-    <app-home></app-home>
-  </section>
-
-  <section id="about">
-    <app-about></app-about>
-  </section>
-
-  <section id="tasks">
-    <app-task-list />
-  </section>
-  
-  <section id="courses">
-    <app-courses />
-  </section>
-
-</main>
-
-<footer>
-  Developed by Achraf @2027
-</footer>
+</div>

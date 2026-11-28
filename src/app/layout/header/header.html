@@ -1,0 +1,28 @@
+<header class="header">
+
+  <div class="header-content">
+
+    <h1>TaskFlow</h1>
+
+    <div class="cart-summary">
+
+      <div class="cart-info">
+        <span>Mon panier</span>
+
+        <p>
+          {{ totalItems() }} produit(s)
+          | {{ totalPrice() }} DH
+        </p>
+      </div>
+
+      <button
+        (click)="viderPanier()"
+        [disabled]="totalItems() === 0">
+        Vider le panier
+      </button>
+
+    </div>
+
+  </div>
+
+</header>
