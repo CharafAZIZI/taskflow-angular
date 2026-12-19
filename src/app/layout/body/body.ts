@@ -1,13 +1,13 @@
 import { Component } from '@angular/core';
-import { Catalogue } from '../../catalogue/catalogue';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-body',
   standalone: true,
-  imports: [Catalogue],
+  imports: [RouterModule],
   templateUrl: './body.html',
   styleUrl: './body.scss'
 })
 export class CatalogueBody {
-
+  
 }
